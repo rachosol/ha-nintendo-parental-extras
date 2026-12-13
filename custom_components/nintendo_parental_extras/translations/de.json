@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nintendo Switch Extras",
+        "description": "Fügt jeder Nintendo Switch der Jugendschutz-Integration die Extras hinzu (aktuelles Spiel, aktiver Benutzer, Spiele heute)."
+      }
+    },
+    "abort": {
+      "core_missing": "Richte zuerst die offizielle Nintendo-Switch-Jugendschutz-Integration ein."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "game_running": {
+        "name": "Spiel läuft"
+      },
+      "in_use": {
+        "name": "In Benutzung"
+      }
+    },
+    "sensor": {
+      "current_game": {
+        "name": "Aktuelles Spiel"
+      },
+      "current_game_id": {
+        "name": "ID des aktuellen Spiels"
+      },
+      "last_game": {
+        "name": "Letztes Spiel"
+      },
+      "active_player": {
+        "name": "Aktiver Benutzer"
+      },
+      "games_today": {
+        "name": "Spiele heute"
+      }
+    }
+  }
+}

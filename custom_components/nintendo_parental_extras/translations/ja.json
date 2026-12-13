@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nintendo Switch エクストラ",
+        "description": "保護者による使用制限連携の各 Nintendo Switch に追加情報（プレイ中のゲーム、使用中のユーザー、今日のゲーム）を加えます。"
+      }
+    },
+    "abort": {
+      "core_missing": "先に公式の Nintendo Switch 保護者による使用制限連携を設定してください。"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "game_running": {
+        "name": "ゲーム中"
+      },
+      "in_use": {
+        "name": "使用中"
+      }
+    },
+    "sensor": {
+      "current_game": {
+        "name": "プレイ中のゲーム"
+      },
+      "current_game_id": {
+        "name": "プレイ中のゲーム ID"
+      },
+      "last_game": {
+        "name": "最後のゲーム"
+      },
+      "active_player": {
+        "name": "使用中のユーザー"
+      },
+      "games_today": {
+        "name": "今日のゲーム"
+      }
+    }
+  }
+}

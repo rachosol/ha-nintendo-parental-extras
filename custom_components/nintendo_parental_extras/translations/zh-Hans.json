@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nintendo Switch 扩展",
+        "description": "为家长控制集成中的每台 Nintendo Switch 添加扩展信息（当前游戏、当前用户、今日游戏）。"
+      }
+    },
+    "abort": {
+      "core_missing": "请先设置官方 Nintendo Switch 家长控制集成。"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "game_running": {
+        "name": "游戏中"
+      },
+      "in_use": {
+        "name": "使用中"
+      }
+    },
+    "sensor": {
+      "current_game": {
+        "name": "当前游戏"
+      },
+      "current_game_id": {
+        "name": "当前游戏 ID"
+      },
+      "last_game": {
+        "name": "上次游戏"
+      },
+      "active_player": {
+        "name": "当前用户"
+      },
+      "games_today": {
+        "name": "今日游戏"
+      }
+    }
+  }
+}

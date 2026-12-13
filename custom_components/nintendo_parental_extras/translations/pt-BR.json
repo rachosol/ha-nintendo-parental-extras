@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Extras do Nintendo Switch",
+        "description": "Adiciona os extras (jogo atual, usuário ativo, jogos de hoje) a cada Nintendo Switch da integração de controle parental."
+      }
+    },
+    "abort": {
+      "core_missing": "Configure primeiro a integração oficial de controle parental do Nintendo Switch."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "game_running": {
+        "name": "Jogando"
+      },
+      "in_use": {
+        "name": "Em uso"
+      }
+    },
+    "sensor": {
+      "current_game": {
+        "name": "Jogo atual"
+      },
+      "current_game_id": {
+        "name": "ID do jogo atual"
+      },
+      "last_game": {
+        "name": "Último jogo"
+      },
+      "active_player": {
+        "name": "Usuário ativo"
+      },
+      "games_today": {
+        "name": "Jogos de hoje"
+      }
+    }
+  }
+}

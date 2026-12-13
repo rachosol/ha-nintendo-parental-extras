@@ -1,0 +1,14 @@
+{
+  "domain": "nintendo_parental_extras",
+  "name": "Nintendo Switch parental controls extras",
+  "after_dependencies": ["nintendo_parental_controls"],
+  "codeowners": ["@rachosol"],
+  "config_flow": true,
+  "documentation": "https://github.com/rachosol/ha-nintendo-parental-extras",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/rachosol/ha-nintendo-parental-extras/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

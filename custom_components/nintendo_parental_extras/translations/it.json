@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Extra Nintendo Switch",
+        "description": "Aggiunge gli extra (gioco attuale, utente attivo, giochi di oggi) a ogni Nintendo Switch dell'integrazione del filtro famiglia."
+      }
+    },
+    "abort": {
+      "core_missing": "Configura prima l'integrazione ufficiale del filtro famiglia di Nintendo Switch."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "game_running": {
+        "name": "Gioco in corso"
+      },
+      "in_use": {
+        "name": "In uso"
+      }
+    },
+    "sensor": {
+      "current_game": {
+        "name": "Gioco attuale"
+      },
+      "current_game_id": {
+        "name": "ID del gioco attuale"
+      },
+      "last_game": {
+        "name": "Ultimo gioco"
+      },
+      "active_player": {
+        "name": "Utente attivo"
+      },
+      "games_today": {
+        "name": "Giochi di oggi"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nintendo Switch 추가 기능",
+        "description": "자녀 보호 통합의 각 Nintendo Switch에 추가 정보(현재 게임, 활성 사용자, 오늘의 게임)를 더합니다."
+      }
+    },
+    "abort": {
+      "core_missing": "먼저 공식 Nintendo Switch 자녀 보호 통합을 설정하세요."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "game_running": {
+        "name": "게임 중"
+      },
+      "in_use": {
+        "name": "사용 중"
+      }
+    },
+    "sensor": {
+      "current_game": {
+        "name": "현재 게임"
+      },
+      "current_game_id": {
+        "name": "현재 게임 ID"
+      },
+      "last_game": {
+        "name": "마지막 게임"
+      },
+      "active_player": {
+        "name": "활성 사용자"
+      },
+      "games_today": {
+        "name": "오늘의 게임"
+      }
+    }
+  }
+}

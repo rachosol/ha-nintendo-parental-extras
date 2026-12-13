@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Дополнения Nintendo Switch",
+        "description": "Добавляет к каждой Nintendo Switch из интеграции родительского контроля дополнительные данные (текущая игра, активный пользователь, игры за сегодня)."
+      }
+    },
+    "abort": {
+      "core_missing": "Сначала настройте официальную интеграцию родительского контроля Nintendo Switch."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "game_running": {
+        "name": "Идёт игра"
+      },
+      "in_use": {
+        "name": "Используется"
+      }
+    },
+    "sensor": {
+      "current_game": {
+        "name": "Текущая игра"
+      },
+      "current_game_id": {
+        "name": "ID текущей игры"
+      },
+      "last_game": {
+        "name": "Последняя игра"
+      },
+      "active_player": {
+        "name": "Активный пользователь"
+      },
+      "games_today": {
+        "name": "Игры за сегодня"
+      }
+    }
+  }
+}
